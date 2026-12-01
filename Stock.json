@@ -119,9 +119,9 @@
     },
     {
       "unit": "KG",
-      "amount": "11596.47",
+      "amount": "6885.4",
       "hsn": "0802",
-      "quantity": "16",
+      "quantity": "9.5",
       "rate": "724.78",
       "name": "akhrot",
       "TAX": 5
@@ -231,10 +231,10 @@
     },
     {
       "unit": "KG",
-      "amount": "799.68",
+      "amount": "1018.68",
       "hsn": "0902",
-      "quantity": "2.6",
-      "rate": "307.57",
+      "quantity": "3.6",
+      "rate": "282.97",
       "name": "tea",
       "TAX": 5
     },
@@ -276,10 +276,10 @@
     },
     {
       "unit": "KG",
-      "amount": "1266.98",
+      "amount": "4755.35",
       "hsn": "2501",
-      "quantity": "40",
-      "rate": "31.67",
+      "quantity": "160",
+      "rate": "29.72",
       "name": "SALT (NAMAK)",
       "TAX": 0
     },
@@ -321,10 +321,10 @@
     },
     {
       "unit": "PKT",
-      "amount": "1157.25",
+      "amount": "1646.25",
       "hsn": "2101",
-      "quantity": "13",
-      "rate": "89.02",
+      "quantity": "18",
+      "rate": "91.46",
       "name": "Coffee",
       "TAX": 5
     },
@@ -350,10 +350,10 @@
   "oil": [
     {
       "unit": "PKT",
-      "amount": "328.79",
+      "amount": "22900.22",
       "hsn": "1507",
-      "quantity": "2",
-      "rate": "164.39",
+      "quantity": "152",
+      "rate": "150.66",
       "name": "refind soya oil",
       "TAX": 5
     },
@@ -406,10 +406,10 @@
   "atta_maida": [
     {
       "unit": "KG",
-      "amount": "337.76",
+      "amount": "9827.43",
       "hsn": "1101",
-      "quantity": "15",
-      "rate": "22.52",
+      "quantity": "340",
+      "rate": "28.9",
       "name": "atta",
       "TAX": 0
     },
@@ -451,10 +451,10 @@
     },
     {
       "unit": "KG",
-      "amount": "505.64",
+      "amount": "20340.36",
       "hsn": "1101",
-      "quantity": "18",
-      "rate": "28.09",
+      "quantity": "618",
+      "rate": "32.91",
       "name": "MAIDA",
       "TAX": 0
     },
@@ -498,10 +498,10 @@
     },
     {
       "unit": "PKT",
-      "amount": "770.52",
+      "amount": "2913.27",
       "hsn": "0910",
-      "quantity": "11",
-      "rate": "70.05",
+      "quantity": "41",
+      "rate": "71.06",
       "name": "chat massala 0910",
       "TAX": 5
     },
@@ -525,10 +525,10 @@
     },
     {
       "unit": "PKT",
-      "amount": "3300.26",
+      "amount": "6223.83",
       "hsn": "0904",
-      "quantity": "34",
-      "rate": "97.07",
+      "quantity": "64",
+      "rate": "97.25",
       "name": "deggi mirch 0904",
       "TAX": 5
     },
@@ -705,10 +705,10 @@
     },
     {
       "unit": "PKT",
-      "amount": "2835.64",
+      "amount": "5006.01",
       "hsn": "0910",
-      "quantity": "41",
-      "rate": "69.16",
+      "quantity": "71",
+      "rate": "70.51",
       "name": "chana masala",
       "TAX": 5
     },
@@ -723,10 +723,10 @@
     },
     {
       "unit": "PKT",
-      "amount": "684.12",
+      "amount": "5290.55",
       "hsn": "0910",
-      "quantity": "9",
-      "rate": "76.01",
+      "quantity": "69",
+      "rate": "76.67",
       "name": "kitchen king",
       "TAX": 5
     },
@@ -741,10 +741,10 @@
     },
     {
       "unit": "PKT",
-      "amount": "1262.34",
+      "amount": "3410.61",
       "hsn": "0910",
-      "quantity": "18",
-      "rate": "70.13",
+      "quantity": "48",
+      "rate": "71.05",
       "name": "Chicken Masala",
       "TAX": 5
     },
@@ -815,9 +815,9 @@
     },
     {
       "unit": "KG",
-      "amount": "43075.3",
+      "amount": "34471.71",
       "hsn": "1701",
-      "quantity": "751",
+      "quantity": "601",
       "rate": "57.36",
       "name": "sugar",
       "TAX": 5
@@ -907,9 +907,9 @@
     },
     {
       "unit": "KG",
-      "amount": "18455.37",
+      "amount": "14841.73",
       "hsn": "1006",
-      "quantity": "286",
+      "quantity": "230",
       "rate": "64.53",
       "name": "rice tibar",
       "TAX": 0
@@ -981,9 +981,9 @@
     },
     {
       "unit": "KG",
-      "amount": "9942.57",
+      "amount": "3350.81",
       "hsn": "0713",
-      "quantity": "90.5",
+      "quantity": "30.5",
       "rate": "109.86",
       "name": "dal masoor",
       "TAX": 0
@@ -1026,9 +1026,9 @@
     },
     {
       "unit": "KG",
-      "amount": "7851.43",
+      "amount": "3177.96",
       "hsn": "0713",
-      "quantity": "67.2",
+      "quantity": "27.2",
       "rate": "116.84",
       "name": "dal urad",
       "TAX": 0
