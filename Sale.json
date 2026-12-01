@@ -27991,6 +27991,90 @@
       "S_NO": "BS 115",
       "tax": 0,
       "type": "cre"
+    },
+    {
+      "nat": "9135",
+      "ITEM": "sugar",
+      "DATE": "2026-11-25",
+      "GSTIN": "09ADJPS0776R1ZI",
+      "QT": "150",
+      "RATE": "58",
+      "GP": "sugar_boora",
+      "S_NO": "TI 76",
+      "tax": 5,
+      "type": "cre"
+    },
+    {
+      "nat": "4965.87",
+      "ITEM": "akhrot",
+      "DATE": "2026-11-25",
+      "GSTIN": "09ADJPS0776R1ZI",
+      "QT": "6.5",
+      "RATE": "727.6",
+      "GP": "dry_fruits",
+      "S_NO": "TI 76",
+      "tax": 5,
+      "type": "cre"
+    },
+    {
+      "nat": "16000",
+      "ITEM": "atta",
+      "DATE": "2026-11-26",
+      "GSTIN": "09ADJPS0776R1ZI",
+      "QT": "500",
+      "RATE": "32",
+      "GP": "atta_maida",
+      "S_NO": "BS 117",
+      "tax": 0,
+      "type": "cre"
+    },
+    {
+      "nat": "14400",
+      "ITEM": "MAIDA",
+      "DATE": "2026-11-26",
+      "GSTIN": "09ADJPS0776R1ZI",
+      "QT": "400",
+      "RATE": "36",
+      "GP": "atta_maida",
+      "S_NO": "BS 117",
+      "tax": 0,
+      "type": "cre"
+    },
+    {
+      "nat": "8400",
+      "ITEM": "dal masoor",
+      "DATE": "2026-11-26",
+      "GSTIN": "09ADJPS0776R1ZI",
+      "QT": "60",
+      "RATE": "140",
+      "GP": "dal",
+      "S_NO": "BS 117",
+      "tax": 0,
+      "type": "cre"
+    },
+    {
+      "nat": "6000",
+      "ITEM": "dal urad",
+      "DATE": "2026-11-26",
+      "GSTIN": "09ADJPS0776R1ZI",
+      "QT": "40",
+      "RATE": "150",
+      "GP": "dal",
+      "S_NO": "BS 117",
+      "tax": 0,
+      "type": "cre"
+    },
+    {
+      "nat": "5152",
+      "ITEM": "rice tibar",
+      "DATE": "2026-11-26",
+      "GSTIN": "09ADJPS0776R1ZI",
+      "QT": "56",
+      "RATE": "92",
+      "GP": "rice",
+      "S_NO": "BS 117",
+      "tax": 0,
+      "type": "cre"
     }
   ],
   "hotal_abha_regency": [
@@ -44754,6 +44838,30 @@
       "GP": "sugar_boora",
       "S_NO": "TI 75",
       "tax": 5,
+      "type": "cash"
+    },
+    {
+      "nat": "6037.5",
+      "ITEM": "atta",
+      "DATE": "2026-11-27",
+      "GSTIN": " ",
+      "QT": "175",
+      "RATE": "34.5",
+      "GP": "atta_maida",
+      "S_NO": "BS 118",
+      "tax": 0,
+      "type": "cash"
+    },
+    {
+      "nat": "960",
+      "ITEM": "SALT (NAMAK)",
+      "DATE": "2026-11-29",
+      "GSTIN": " ",
+      "QT": "30",
+      "RATE": "32",
+      "GP": "other",
+      "S_NO": "BS 119",
+      "tax": 0,
       "type": "cash"
     }
   ],
