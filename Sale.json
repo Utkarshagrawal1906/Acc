@@ -7985,6 +7985,54 @@
       "S_NO": "TI 73",
       "tax": 5,
       "type": "cre"
+    },
+    {
+      "nat": 23940,
+      "ITEM": "refind soya oil",
+      "DATE": "2026-12-02",
+      "GSTIN": "09MJGPS2227A1Z5",
+      "QT": 150,
+      "RATE": 152,
+      "GP": "oil",
+      "S_NO": "TI 77",
+      "tax": 5,
+      "type": "cre"
+    },
+    {
+      "nat": 11781,
+      "ITEM": "MUSTARD OIL",
+      "DATE": "2026-12-02",
+      "GSTIN": "09MJGPS2227A1Z5",
+      "QT": 60,
+      "RATE": 187,
+      "GP": "oil",
+      "S_NO": "TI 77",
+      "tax": 5,
+      "type": "cre"
+    },
+    {
+      "nat": 6600,
+      "ITEM": "atta",
+      "DATE": "2026-12-03",
+      "GSTIN": "09MJGPS2227A1Z5",
+      "QT": 200,
+      "RATE": 33,
+      "GP": "atta_maida",
+      "S_NO": "BS 120",
+      "tax": 0,
+      "type": "cre"
+    },
+    {
+      "nat": 12687.5,
+      "ITEM": "MAIDA",
+      "DATE": "2026-12-03",
+      "GSTIN": "09MJGPS2227A1Z5",
+      "QT": 350,
+      "RATE": 36.25,
+      "GP": "atta_maida",
+      "S_NO": "BS 120",
+      "tax": 0,
+      "type": "cre"
     }
   ],
   "palm_tree_hotel_and_restaurent": [
@@ -28075,6 +28123,138 @@
       "S_NO": "BS 117",
       "tax": 0,
       "type": "cre"
+    },
+    {
+      "nat": "3300",
+      "ITEM": "atta",
+      "DATE": "2026-12-04",
+      "GSTIN": "09ADJPS0776R1ZI",
+      "QT": "100",
+      "RATE": "33",
+      "GP": "atta_maida",
+      "S_NO": "BS 121",
+      "tax": 0,
+      "type": "cre"
+    },
+    {
+      "nat": "7400",
+      "ITEM": "MAIDA",
+      "DATE": "2026-12-04",
+      "GSTIN": "09ADJPS0776R1ZI",
+      "QT": "200",
+      "RATE": "37",
+      "GP": "atta_maida",
+      "S_NO": "BS 121",
+      "tax": 0,
+      "type": "cre"
+    },
+    {
+      "nat": "1290",
+      "ITEM": "dal moong",
+      "DATE": "2026-12-04",
+      "GSTIN": "09ADJPS0776R1ZI",
+      "QT": "10",
+      "RATE": "129",
+      "GP": "dal",
+      "S_NO": "BS 121",
+      "tax": 0,
+      "type": "cre"
+    },
+    {
+      "nat": "18270",
+      "ITEM": "sugar",
+      "DATE": "2026-12-05",
+      "GSTIN": "09ADJPS0776R1ZI",
+      "QT": "300",
+      "RATE": "58",
+      "GP": "sugar_boora",
+      "S_NO": "TI 78",
+      "tax": 5,
+      "type": "cre"
+    },
+    {
+      "nat": "3727.5",
+      "ITEM": "chana masala",
+      "DATE": "2026-12-05",
+      "GSTIN": "09ADJPS0776R1ZI",
+      "QT": "50",
+      "RATE": "71",
+      "GP": "masale",
+      "S_NO": "TI 78",
+      "tax": 5,
+      "type": "cre"
+    },
+    {
+      "nat": "5145",
+      "ITEM": "deggi mirch 0904",
+      "DATE": "2026-12-05",
+      "GSTIN": "09ADJPS0776R1ZI",
+      "QT": "50",
+      "RATE": "98",
+      "GP": "masale",
+      "S_NO": "TI 78",
+      "tax": 5,
+      "type": "cre"
+    },
+    {
+      "nat": "4095",
+      "ITEM": "kitchen king",
+      "DATE": "2026-12-05",
+      "GSTIN": "09ADJPS0776R1ZI",
+      "QT": "50",
+      "RATE": "78",
+      "GP": "masale",
+      "S_NO": "TI 78",
+      "tax": 5,
+      "type": "cre"
+    },
+    {
+      "nat": "3024",
+      "ITEM": "Chicken Masala",
+      "DATE": "2026-12-05",
+      "GSTIN": "09ADJPS0776R1ZI",
+      "QT": "40",
+      "RATE": "72",
+      "GP": "masale",
+      "S_NO": "TI 78",
+      "tax": 5,
+      "type": "cre"
+    },
+    {
+      "nat": "5880",
+      "ITEM": "Makhana tax",
+      "DATE": "2026-12-05",
+      "GSTIN": "09ADJPS0776R1ZI",
+      "QT": "10",
+      "RATE": "560",
+      "GP": "dry_fruits",
+      "S_NO": "TI 78",
+      "tax": 5,
+      "type": "cre"
+    },
+    {
+      "nat": "4914",
+      "ITEM": "badam ming 0802",
+      "DATE": "2026-12-05",
+      "GSTIN": "09ADJPS0776R1ZI",
+      "QT": "6",
+      "RATE": "780",
+      "GP": "dry_fruits",
+      "S_NO": "TI 78",
+      "tax": 5,
+      "type": "cre"
+    },
+    {
+      "nat": "4599",
+      "ITEM": "kaju",
+      "DATE": "2026-12-05",
+      "GSTIN": "09ADJPS0776R1ZI",
+      "QT": "6",
+      "RATE": "730",
+      "GP": "dry_fruits",
+      "S_NO": "TI 78",
+      "tax": 5,
+      "type": "cre"
     }
   ],
   "hotal_abha_regency": [
@@ -44863,6 +45043,54 @@
       "S_NO": "BS 119",
       "tax": 0,
       "type": "cash"
+    },
+    {
+      "nat": "3900",
+      "ITEM": "dal moong",
+      "DATE": "2026-12-06",
+      "GSTIN": " ",
+      "QT": "30",
+      "RATE": "130",
+      "GP": "dal",
+      "S_NO": "BS 122",
+      "tax": 0,
+      "type": "cre"
+    },
+    {
+      "nat": "4500",
+      "ITEM": "rajma",
+      "DATE": "2026-12-06",
+      "GSTIN": " ",
+      "QT": "30",
+      "RATE": "150",
+      "GP": "dal",
+      "S_NO": "BS 122",
+      "tax": 0,
+      "type": "cre"
+    },
+    {
+      "nat": "3885",
+      "ITEM": "dal chana",
+      "DATE": "2026-12-06",
+      "GSTIN": " ",
+      "QT": "35",
+      "RATE": "111",
+      "GP": "dal",
+      "S_NO": "BS 122",
+      "tax": 0,
+      "type": "cre"
+    },
+    {
+      "nat": "8690",
+      "ITEM": "rice tibar",
+      "DATE": "2026-12-07",
+      "GSTIN": " ",
+      "QT": "110",
+      "RATE": "79",
+      "GP": "rice",
+      "S_NO": "BS 123",
+      "tax": 0,
+      "type": "cre"
     }
   ],
   "pick_n_pay_store": [
