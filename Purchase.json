@@ -851,6 +851,18 @@
       "S_NO": "4038",
       "tax": 5,
       "type": "cash"
+    },
+    {
+      "nat": "900.02",
+      "ITEM": "tea",
+      "DATE": "2026-12-04",
+      "GSTIN": "09AHPPV3807L2ZI",
+      "QT": "4",
+      "RATE": "214.29",
+      "GP": "other",
+      "S_NO": "4179",
+      "tax": 5,
+      "type": "cash"
     }
   ],
   "dev_goldiee_agency": [
@@ -28711,6 +28723,30 @@
       "RATE": "150.48",
       "GP": "oil",
       "S_NO": "37352",
+      "tax": 5,
+      "type": "deb"
+    },
+    {
+      "nat": "8400",
+      "ITEM": "Refind SF Oil",
+      "DATE": "2026-12-04",
+      "GSTIN": "09ACNPK3863G1Z9",
+      "QT": "50",
+      "RATE": "160",
+      "GP": "oil",
+      "S_NO": "38179",
+      "tax": 5,
+      "type": "deb"
+    },
+    {
+      "nat": "16800.34",
+      "ITEM": "MUSTARD OIL",
+      "DATE": "2026-12-04",
+      "GSTIN": "09ACNPK3863G1Z9",
+      "QT": "84",
+      "RATE": "190.48",
+      "GP": "oil",
+      "S_NO": "38179",
       "tax": 5,
       "type": "deb"
     }
