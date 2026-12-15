@@ -28255,6 +28255,42 @@
       "S_NO": "TI 78",
       "tax": 5,
       "type": "cre"
+    },
+    {
+      "nat": "16200",
+      "ITEM": "dal chana",
+      "DATE": "2026-12-13",
+      "GSTIN": "09ADJPS0776R1ZI",
+      "QT": "180",
+      "RATE": "90",
+      "GP": "dal",
+      "S_NO": "BS 126",
+      "tax": 0,
+      "type": "cash"
+    },
+    {
+      "nat": "14400",
+      "ITEM": "dal moong",
+      "DATE": "2026-12-13",
+      "GSTIN": "09ADJPS0776R1ZI",
+      "QT": "120",
+      "RATE": "120",
+      "GP": "dal",
+      "S_NO": "BS 126",
+      "tax": 0,
+      "type": "cash"
+    },
+    {
+      "nat": "7845.6",
+      "ITEM": "dal urad",
+      "DATE": "2026-12-13",
+      "GSTIN": "09ADJPS0776R1ZI",
+      "QT": "56",
+      "RATE": "140.1",
+      "GP": "dal",
+      "S_NO": "BS 126",
+      "tax": 0,
+      "type": "cash"
     }
   ],
   "hotal_abha_regency": [
@@ -45091,6 +45127,30 @@
       "S_NO": "BS 123",
       "tax": 0,
       "type": "cre"
+    },
+    {
+      "nat": "5440",
+      "ITEM": "rice tibar",
+      "DATE": "2026-12-10",
+      "GSTIN": " ",
+      "QT": "68",
+      "RATE": "80",
+      "GP": "rice",
+      "S_NO": "BS 124",
+      "tax": 0,
+      "type": "cash"
+    },
+    {
+      "nat": "4320",
+      "ITEM": "dal chana",
+      "DATE": "2026-12-12",
+      "GSTIN": " ",
+      "QT": "54",
+      "RATE": "80",
+      "GP": "dal",
+      "S_NO": "BS 125",
+      "tax": 0,
+      "type": "cash"
     }
   ],
   "pick_n_pay_store": [
