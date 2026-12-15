@@ -1801,6 +1801,18 @@
       "S_NO": "3740",
       "tax": 5,
       "type": "cash"
+    },
+    {
+      "nat": "1530.02",
+      "ITEM": "tea",
+      "DATE": "2026-12-09",
+      "GSTIN": "09ABCPV2211R1Z8",
+      "QT": "3",
+      "RATE": "485.72",
+      "GP": "other",
+      "S_NO": "5399",
+      "tax": 5,
+      "type": "cash"
     }
   ],
   "sagar_and_co": [
@@ -7269,6 +7281,102 @@
       "RATE": "250",
       "GP": "masale",
       "S_NO": "2059",
+      "tax": 5,
+      "type": "deb"
+    },
+    {
+      "nat": "11781",
+      "ITEM": "deggi mirch 0904",
+      "DATE": "2026-12-13",
+      "GSTIN": "09AEXPG6147B1ZA",
+      "QT": "120",
+      "RATE": "93.5",
+      "GP": "masale",
+      "S_NO": "2281",
+      "tax": 5,
+      "type": "deb"
+    },
+    {
+      "nat": "7087.5",
+      "ITEM": "kitchen king",
+      "DATE": "2026-12-13",
+      "GSTIN": "09AEXPG6147B1ZA",
+      "QT": "90",
+      "RATE": "75",
+      "GP": "masale",
+      "S_NO": "2281",
+      "tax": 5,
+      "type": "deb"
+    },
+    {
+      "nat": "6615",
+      "ITEM": "chana masala",
+      "DATE": "2026-12-13",
+      "GSTIN": "09AEXPG6147B1ZA",
+      "QT": "90",
+      "RATE": "70",
+      "GP": "masale",
+      "S_NO": "2281",
+      "tax": 5,
+      "type": "deb"
+    },
+    {
+      "nat": "6615",
+      "ITEM": "chat massala 0910",
+      "DATE": "2026-12-13",
+      "GSTIN": "09AEXPG6147B1ZA",
+      "QT": "90",
+      "RATE": "70",
+      "GP": "masale",
+      "S_NO": "2281",
+      "tax": 5,
+      "type": "deb"
+    },
+    {
+      "nat": "7106.4",
+      "ITEM": "meat masala",
+      "DATE": "2026-12-13",
+      "GSTIN": "09AEXPG6147B1ZA",
+      "QT": "90",
+      "RATE": "75.2",
+      "GP": "masale",
+      "S_NO": "2281",
+      "tax": 5,
+      "type": "deb"
+    },
+    {
+      "nat": "3780",
+      "ITEM": "loung 0907",
+      "DATE": "2026-12-13",
+      "GSTIN": "09AEXPG6147B1ZA",
+      "QT": "5",
+      "RATE": "720",
+      "GP": "masale",
+      "S_NO": "2281",
+      "tax": 5,
+      "type": "deb"
+    },
+    {
+      "nat": "2677.5",
+      "ITEM": "dalchini",
+      "DATE": "2026-12-13",
+      "GSTIN": "09AEXPG6147B1ZA",
+      "QT": "10",
+      "RATE": "255",
+      "GP": "masale",
+      "S_NO": "2281",
+      "tax": 5,
+      "type": "deb"
+    },
+    {
+      "nat": "2782.5",
+      "ITEM": "jeera",
+      "DATE": "2026-12-13",
+      "GSTIN": "09AEXPG6147B1ZA",
+      "QT": "10",
+      "RATE": "265",
+      "GP": "masale",
+      "S_NO": "2281",
       "tax": 5,
       "type": "deb"
     }
@@ -16996,6 +17104,54 @@
       "GP": "rice",
       "S_NO": "170",
       "tax": 5,
+      "type": "deb"
+    },
+    {
+      "nat": "18000",
+      "ITEM": "dal chana",
+      "DATE": "2026-12-02",
+      "GSTIN": "09ABOPG8156C1ZI",
+      "QT": "300",
+      "RATE": "60",
+      "GP": "dal",
+      "S_NO": "2047",
+      "tax": 0,
+      "type": "deb"
+    },
+    {
+      "nat": "18900",
+      "ITEM": "dal moong",
+      "DATE": "2026-12-02",
+      "GSTIN": "09ABOPG8156C1ZI",
+      "QT": "210",
+      "RATE": "90",
+      "GP": "dal",
+      "S_NO": "2047",
+      "tax": 0,
+      "type": "deb"
+    },
+    {
+      "nat": "21000",
+      "ITEM": "dal urad",
+      "DATE": "2026-12-02",
+      "GSTIN": "09ABOPG8156C1ZI",
+      "QT": "210",
+      "RATE": "100",
+      "GP": "dal",
+      "S_NO": "2047",
+      "tax": 0,
+      "type": "deb"
+    },
+    {
+      "nat": "2100",
+      "ITEM": "RICE BASMATI SELA",
+      "DATE": "2026-12-02",
+      "GSTIN": "09ABOPG8156C1ZI",
+      "QT": "30",
+      "RATE": "70",
+      "GP": "rice",
+      "S_NO": "2047",
+      "tax": 0,
       "type": "deb"
     }
   ],
@@ -28747,6 +28903,18 @@
       "RATE": "190.48",
       "GP": "oil",
       "S_NO": "38179",
+      "tax": 5,
+      "type": "deb"
+    },
+    {
+      "nat": "9400.02",
+      "ITEM": "refind soya oil",
+      "DATE": "2026-12-13",
+      "GSTIN": "09ACNPK3863G1Z9",
+      "QT": "60",
+      "RATE": "149.21",
+      "GP": "oil",
+      "S_NO": "39697",
       "tax": 5,
       "type": "deb"
     }
