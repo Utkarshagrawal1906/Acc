@@ -231,10 +231,10 @@
     },
     {
       "unit": "KG",
-      "amount": "1875.84",
+      "amount": "3333",
       "hsn": "0902",
-      "quantity": "7.6",
-      "rate": "246.82",
+      "quantity": "10.6",
+      "rate": "314.43",
       "name": "tea",
       "TAX": 5
     },
@@ -350,10 +350,10 @@
   "oil": [
     {
       "unit": "PKT",
-      "amount": "301.32",
+      "amount": "9253.72",
       "hsn": "1507",
-      "quantity": "2",
-      "rate": "150.66",
+      "quantity": "62",
+      "rate": "149.25",
       "name": "refind soya oil",
       "TAX": 5
     },
@@ -498,10 +498,10 @@
     },
     {
       "unit": "PKT",
-      "amount": "2913.27",
+      "amount": "9213.27",
       "hsn": "0910",
-      "quantity": "41",
-      "rate": "71.06",
+      "quantity": "131",
+      "rate": "70.33",
       "name": "chat massala 0910",
       "TAX": 5
     },
@@ -525,10 +525,10 @@
     },
     {
       "unit": "PKT",
-      "amount": "1361.46",
+      "amount": "12581.46",
       "hsn": "0904",
-      "quantity": "14",
-      "rate": "97.25",
+      "quantity": "134",
+      "rate": "93.89",
       "name": "deggi mirch 0904",
       "TAX": 5
     },
@@ -660,10 +660,10 @@
     },
     {
       "unit": "KG",
-      "amount": "2326.22",
+      "amount": "4876.22",
       "hsn": "0906",
-      "quantity": "9.7",
-      "rate": "239.82",
+      "quantity": "19.7",
+      "rate": "247.52",
       "name": "dalchini",
       "TAX": 5
     },
@@ -678,10 +678,10 @@
     },
     {
       "unit": "KG",
-      "amount": "3949.39",
+      "amount": "6599.39",
       "hsn": "0909",
-      "quantity": "16",
-      "rate": "246.84",
+      "quantity": "26",
+      "rate": "253.82",
       "name": "jeera",
       "TAX": 5
     },
@@ -696,37 +696,37 @@
     },
     {
       "unit": "KG",
-      "amount": "1633.51",
+      "amount": "5233.51",
       "hsn": "0907",
-      "quantity": "2.2",
-      "rate": "742.51",
+      "quantity": "7.2",
+      "rate": "726.88",
       "name": "loung 0907",
       "TAX": 5
     },
     {
       "unit": "PKT",
-      "amount": "1480.65",
+      "amount": "7780.65",
       "hsn": "0910",
-      "quantity": "21",
-      "rate": "70.51",
+      "quantity": "111",
+      "rate": "70.1",
       "name": "chana masala",
       "TAX": 5
     },
     {
       "unit": "PKT",
-      "amount": "0",
+      "amount": "6768",
       "hsn": "0910",
-      "quantity": "0",
-      "rate": "73.56",
+      "quantity": "90",
+      "rate": "75.2",
       "name": "meat masala",
       "TAX": 5
     },
     {
       "unit": "PKT",
-      "amount": "1456.82",
+      "amount": "8206.82",
       "hsn": "0910",
-      "quantity": "19",
-      "rate": "76.67",
+      "quantity": "109",
+      "rate": "75.29",
       "name": "kitchen king",
       "TAX": 5
     },
@@ -853,10 +853,10 @@
     },
     {
       "unit": "KG",
-      "amount": "471.54",
+      "amount": "2571.54",
       "hsn": "1006",
-      "quantity": "6.72",
-      "rate": "70.17",
+      "quantity": "36.72",
+      "rate": "70.03",
       "name": "RICE BASMATI SELA",
       "TAX": 0
     },
@@ -907,9 +907,9 @@
     },
     {
       "unit": "KG",
-      "amount": "7743.51",
+      "amount": "3355.52",
       "hsn": "1006",
-      "quantity": "120",
+      "quantity": "52",
       "rate": "64.53",
       "name": "rice tibar",
       "TAX": 0
@@ -972,10 +972,10 @@
   "dal": [
     {
       "unit": "KG",
-      "amount": "956.67",
+      "amount": "4693.45",
       "hsn": "0713",
-      "quantity": "11",
-      "rate": "86.97",
+      "quantity": "77",
+      "rate": "60.95",
       "name": "dal chana",
       "TAX": 0
     },
@@ -1017,19 +1017,19 @@
     },
     {
       "unit": "KG",
-      "amount": "1786.15",
+      "amount": "9798.7",
       "hsn": "0713",
-      "quantity": "18",
-      "rate": "99.23",
+      "quantity": "108",
+      "rate": "90.73",
       "name": "dal moong",
       "TAX": 0
     },
     {
       "unit": "KG",
-      "amount": "3177.96",
+      "amount": "18469.84",
       "hsn": "0713",
-      "quantity": "27.2",
-      "rate": "116.84",
+      "quantity": "181.2",
+      "rate": "101.93",
       "name": "dal urad",
       "TAX": 0
     },
