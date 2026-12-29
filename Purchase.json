@@ -863,6 +863,66 @@
       "S_NO": "4179",
       "tax": 5,
       "type": "cash"
+    },
+    {
+      "nat": "1960",
+      "ITEM": "tea",
+      "DATE": "2026-12-20",
+      "GSTIN": "09AHPPV3807L2ZI",
+      "QT": "4",
+      "RATE": "466.67",
+      "GP": "other",
+      "S_NO": "4498",
+      "tax": 5,
+      "type": "cash"
+    },
+    {
+      "nat": "270",
+      "ITEM": "tea",
+      "DATE": "2026-12-20",
+      "GSTIN": "09AHPPV3807L2ZI",
+      "QT": "1.5",
+      "RATE": "171.43",
+      "GP": "other",
+      "S_NO": "4498",
+      "tax": 5,
+      "type": "cash"
+    },
+    {
+      "nat": "862.06",
+      "ITEM": "Coffee",
+      "DATE": "2026-12-20",
+      "GSTIN": "09AHPPV3807L2ZI",
+      "QT": "8",
+      "RATE": "102.63",
+      "GP": "other",
+      "S_NO": "4498",
+      "tax": 5,
+      "type": "cash"
+    },
+    {
+      "nat": "2920",
+      "ITEM": "SALT (NAMAK)",
+      "DATE": "2026-12-24",
+      "GSTIN": "09AHPPV3807L2ZI",
+      "QT": "100",
+      "RATE": "29.2",
+      "GP": "other",
+      "S_NO": "4535",
+      "tax": 0,
+      "type": "cash"
+    },
+    {
+      "nat": "1160",
+      "ITEM": "SALT (NAMAK)",
+      "DATE": "2026-12-26",
+      "GSTIN": "09AHPPV3807L2ZI",
+      "QT": "25",
+      "RATE": "46.4",
+      "GP": "other",
+      "S_NO": "4585",
+      "tax": 0,
+      "type": "cash"
     }
   ],
   "dev_goldiee_agency": [
@@ -7493,6 +7553,30 @@
       "S_NO": "4953",
       "tax": 5,
       "type": "deb"
+    },
+    {
+      "nat": 11880.0171,
+      "ITEM": "MUSTARD OIL",
+      "DATE": "2026-12-24",
+      "GSTIN": "09AGZPA4713F1ZA",
+      "QT": 60,
+      "RATE": 188.5717,
+      "GP": "oil",
+      "S_NO": "5647",
+      "tax": 5,
+      "type": "deb"
+    },
+    {
+      "nat": 5040,
+      "ITEM": "Refind SF Oil",
+      "DATE": "2026-12-24",
+      "GSTIN": "09AGZPA4713F1ZA",
+      "QT": 30,
+      "RATE": 160,
+      "GP": "oil",
+      "S_NO": "5647",
+      "tax": 5,
+      "type": "deb"
     }
   ],
   "amar_distributors": [
@@ -11965,6 +12049,18 @@
       "S_NO": "RD/14895",
       "tax": 5,
       "type": "deb"
+    },
+    {
+      "nat": "3900",
+      "ITEM": "papad",
+      "DATE": "2026-12-25",
+      "GSTIN": "09AFBPV4545B1ZH",
+      "QT": "10",
+      "RATE": "390",
+      "GP": "other",
+      "S_NO": "RB/464",
+      "tax": 0,
+      "type": "cash"
     }
   ],
   "deepak_kumar_ashish_kumar": [
@@ -21013,6 +21109,30 @@
       "RATE": "33",
       "GP": "atta_maida",
       "S_NO": "B611",
+      "tax": 0,
+      "type": "deb"
+    },
+    {
+      "nat": "31600",
+      "ITEM": "atta",
+      "DATE": "2026-12-10",
+      "GSTIN": "09AMKPK8096J1Z9",
+      "QT": "1000",
+      "RATE": "31.6",
+      "GP": "atta_maida",
+      "S_NO": "B948",
+      "tax": 0,
+      "type": "deb"
+    },
+    {
+      "nat": "33600",
+      "ITEM": "MAIDA",
+      "DATE": "2026-12-10",
+      "GSTIN": "09AMKPK8096J1Z9",
+      "QT": "1000",
+      "RATE": "33.6",
+      "GP": "atta_maida",
+      "S_NO": "B948",
       "tax": 0,
       "type": "deb"
     }
